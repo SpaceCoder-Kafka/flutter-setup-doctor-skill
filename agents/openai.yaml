@@ -1,0 +1,5 @@
+interface:
+  display_name: Flutter Setup Doctor
+  short_description: Strict gated macOS Flutter setup with FVM and Flutter 3.35.7
+  description: Guides users through a strict, gated Flutter training environment setup on macOS with FVM, Android Studio, required plugins, optional Xcode, and smoke-test verification.
+  category: developer-tools
